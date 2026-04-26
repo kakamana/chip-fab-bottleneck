@@ -1,0 +1,6 @@
+tracking_uri: ./mlruns
+experiment_name: chip-fab-bottleneck
+artifact_location: ./mlruns/artifacts
+default_tags:
+  project: chip-fab-bottleneck
+  owner: kakamana
